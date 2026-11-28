@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thí nghiệm về tính chất của protein</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="lab-scene">
+        
+<div class="lab-title">
+    Thí nghiệm về tính chất của protein (1)
+</div>
+
+        <!-- Ảnh nền phòng thí nghiệm -->
+        <img
+            class="lab-background"
+            src="assets/lab-background.png"
+            alt="Phòng thí nghiệm"
+        >
+
+        <!-- Khung trắng chứa mô hình protein trên bảng -->
+        <div class="protein-board" id="proteinBoard">
+            <canvas id="microCanvas"></canvas>
+        </div>
+
+        <!-- Lớp vẽ dụng cụ thí nghiệm -->
+        <canvas id="macroCanvas"></canvas>
+
+        <!-- Lời thoại -->
+        <div class="speech-bubble" id="speechBubble" hidden>
+            Một thời gian sau...
+        </div>
+
+        <!-- Điều khiển ở bên phải -->
+        <div class="controls">
+            
+<button id="observe" type="button">
+    QUAN SÁT<br>
+    THÍ NGHIỆM
+</button>
+
+            <button id="reset" type="button">
+                LÀM LẠI
+            </button>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

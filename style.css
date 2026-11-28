@@ -1,0 +1,176 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    background: #dce8f5;
+    font-family: "Segoe UI", Arial, sans-serif;
+    overflow: auto;
+}
+
+.lab-scene {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1635 / 920;
+    min-height: 560px;
+    overflow: hidden;
+    background: #eaf1f8;
+}
+
+.lab-background {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    display: block;
+    z-index: 0;
+}
+
+/* Khung trắng có sẵn trên bảng */
+.protein-board {
+    position: absolute;
+    left: 61.8%;
+    top: 18.5%;
+    width: 38%;
+    height: 40%;
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    z-index: 1;
+}
+
+#microCanvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* Lớp vẽ dụng cụ */
+#macroCanvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    touch-action: none;
+    z-index: 2;
+}
+
+/* Hai nút lớn bên phải */
+.controls {
+    position: absolute;
+    right: 0;
+    top: 62%;
+    width: 17.5%;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    z-index: 5;
+}
+
+.controls button {
+    width: 100%;
+    min-height: 76px;
+    border: none;
+    border-radius: 22px 0 0 22px;
+    color: #ffffff;
+    font-size: clamp(16px, 2.1vw, 34px);
+    font-weight: 800;
+    cursor: pointer;
+    font-family: "Segoe UI", Arial, sans-serif;
+    text-align: center;
+}
+
+#observe {
+    background: #12bdd5;
+    white-space: normal;
+    line-height: 1.3;
+}
+
+#observe:hover {
+    background: #08abc4;
+}
+
+#reset {
+    background: #80db4d;
+}
+
+#reset:hover {
+    background: #6dc93a;
+}
+
+/* Lời thoại phía trên đầu cậu bé */
+.speech-bubble {
+    position: absolute;
+    left: 25%;
+    top: 17%;
+    transform: translateX(-50%);
+
+    width: 25%;
+    padding: 18px 14px;
+
+    background: #169ff0;
+    border-radius: 50%;
+
+    color: white;
+    font-size: clamp(14px, 1.8vw, 28px);
+    font-weight: 800;
+    text-align: center;
+    line-height: 1.3;
+
+    z-index: 7;
+}
+
+/* Đuôi nhọn của bong bóng thoại */
+.speech-bubble::after {
+    content: "";
+    position: absolute;
+    left: 30%;
+    bottom: -27px;
+
+    width: 0;
+    height: 0;
+
+    border-top: 33px solid #169ff0;
+    border-right: 12px solid transparent;
+    border-left: 10px solid transparent;
+
+    transform: rotate(18deg);
+}
+
+.speech-bubble[hidden] {
+    display: none;
+}
+
+/* Thanh tiêu đề thí nghiệm */
+.lab-title {
+    position: absolute;
+    top: 4.2%;
+    left: 0;
+    width: 54%;
+    min-height: 10.2%;
+    padding: 12px 2.8%;
+    display: flex;
+    align-items: center;
+
+    background: #209ff0;
+    color: #ffffff;
+    border-radius: 0 24px 24px 0;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: clamp(18px, 2.5vw, 40px);
+    font-weight: 800;
+    line-height: 1.2;
+    white-space: nowrap;
+
+    z-index: 6;
+}
