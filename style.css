@@ -19,11 +19,11 @@ body {
 .lab-scene {
     position: relative;
     width: 100%;
+    height: auto;
     aspect-ratio: 1635 / 920;
     min-height: 0;
     overflow: hidden;
     background: #eaf1f8;
-    container-type: size;
 }
 
 .lab-background {
